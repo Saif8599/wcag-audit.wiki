@@ -1,6 +1,10 @@
-**Voor deeltaak WCAG Audit ga ik een de website van [Cz](https://www.cz.nl/) testen op basis van toegankelijkheid.**
+# Cz.nl
 
-![image](https://github.com/user-attachments/assets/8e5ab7f3-6f07-46e7-99b7-50dc992ddf69)
+Voor deeltaak WCAG Audit ga ik de website van [Cz](https://www.cz.nl/) testen op basis van toegankelijkheid.
+
+![image](https://github.com/user-attachments/assets/fad843ce-15b7-4f55-a6ce-63fb5d9fc400)
+
+![image](https://github.com/user-attachments/assets/73f706c1-edc7-4dc1-9479-39e493d44232)
 
 ## Lighthouse test 
 ### Goedgekeurde audits : 
@@ -38,7 +42,7 @@
 
 1. Buttons do not have an accessible name
 
-![image](https://github.com/user-attachments/assets/5fd1b208-469e-4bc6-b9ec-2a88b97da6c1)
+![image](https://github.com/user-attachments/assets/47cbc1ab-245f-44b7-9f25-f19bc4e6e53e)
 
 Probleem: De knoppen op de website missen een naam die door screen readers wordt gebruikt om aan te geven wat de knop doet.
 
@@ -47,7 +51,7 @@ Oplossing: Voeg een aria-label attribuut toe aan knoppen zonder tekst.
 
 2. Form elements do not have associated labels
 
-![image](https://github.com/user-attachments/assets/b5207aeb-5599-48f4-be9a-0263943f05ed)
+![image](https://github.com/user-attachments/assets/05628c09-cc85-4562-abfc-cd1458568a10)
 
 Probleem: Form elementen zoals tekstvelden missen een gekoppeld label, waardoor het onduidelijk is wat er in een bepaald veld moet worden ingevoerd.
 
@@ -56,7 +60,7 @@ Oplossing: Koppel het formulieritem aan een label met behulp van het for attribu
 
 3. Background and foreground colors do not have a sufficient contrast ratio.
 
-![image](https://github.com/user-attachments/assets/0a28b6d3-5123-4579-a82e-b33fbf5965e7)
+![image](https://github.com/user-attachments/assets/f1c4860f-8cc4-4d87-a9d9-1ff6025249e5)
 
 Probleem: De kleuren van de achtergrond en tekst hebben niet genoeg contrast, waardoor ze moeilijk leesbaar zijn voor mensen.
 
