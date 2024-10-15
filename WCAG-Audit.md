@@ -78,7 +78,7 @@ Oplossing: De kleuren op contrast laten checken op [contrastchecker](https://web
 
 ### Screen reader
 
-1. Afbeeldingen: Sommige decoratieve afbeeldingen missen een lege alt-tekst (alt=""), waardoor ze niet door de screen reader worden opgelezen.
+1. Afbeeldingen: Alle afbeeldingen hebben een alt-tekst (alt=""), waardoor ze door de screen reader worden opgelezen.
 
 2. Knoppen en formuliervelden: Verschillende knoppen en formulieronderdelen hebben geen duidelijke labels, wat verwarrend kan zijn voor screen reader-gebruikers.
 
